@@ -2,8 +2,8 @@ The following is the process to generate a RAML API documentation from the REST 
 
 A REST endpoint is in the `src/main/ml-modules/services` directory.
 
-# xqDoc Commenting of the endpoint
+## xqDoc Commenting of the endpoint
 
-# Locating RAML files
+## Locating RAML files
 
-# Generating xqDoc from the codebase
+## Generating xqDoc from the codebase
